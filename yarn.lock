@@ -552,16 +552,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@litsx/typescript@npm:^0.6.3":
-  version: 0.6.3
-  resolution: "@litsx/typescript@npm:0.6.3"
+"@litsx/typescript-session@npm:^0.2.1":
+  version: 0.2.2
+  resolution: "@litsx/typescript-session@npm:0.2.2"
+  peerDependencies:
+    typescript: ">=5"
+  checksum: 10c0/36dcda186331006a683bd1074a3f2fcf3c6c99c71c43962c993267c6ff0a1dea2a39329b945c3e7bf489fa880c4decaa5065da0e6ef08d9e0c5ee4204259ed12
+  languageName: node
+  linkType: hard
+
+"@litsx/typescript@npm:^0.6.5":
+  version: 0.6.5
+  resolution: "@litsx/typescript@npm:0.6.5"
   dependencies:
     "@babel/parser": "npm:^7.29.3"
+    "@litsx/authoring": "npm:^0.4.0"
+    "@litsx/typescript-session": "npm:^0.2.1"
   peerDependencies:
     typescript: ">=5"
   bin:
     litsx-tsc: dist/litsx-tsc.js
-  checksum: 10c0/8c03b30e607b7b6e56f0855b085ca1eaf95320f5e441149726c3177883c201d00492e530313a2f8056e6de52b4eaccccd4da056fcc4a7e539d136c2b636e2aab
+  checksum: 10c0/4dd84fa60f343f63bdb6d3bbf5b40d7e3e5921394432da1848f7e351c0ef14f081aac22f9257ff748c29c4a36424d3bb4d2797f10233c21a0f86469e1f4c54cf
   languageName: node
   linkType: hard
 
@@ -4824,7 +4835,7 @@ __metadata:
     "@changesets/cli": "npm:^2.31.0"
     "@litsx/authoring": "npm:^0.4.0"
     "@litsx/core": "npm:^0.5.0"
-    "@litsx/typescript": "npm:^0.6.3"
+    "@litsx/typescript": "npm:^0.6.5"
     "@rollup/plugin-commonjs": "npm:^29.0.2"
     "@rollup/plugin-node-resolve": "npm:^16.0.3"
     "@vscode/vsce": "npm:^3.9.1"
