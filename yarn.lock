@@ -523,12 +523,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@litsx/authoring@npm:^0.4.0":
-  version: 0.4.0
-  resolution: "@litsx/authoring@npm:0.4.0"
+"@litsx/authoring@npm:^0.5.0":
+  version: 0.5.0
+  resolution: "@litsx/authoring@npm:0.5.0"
   dependencies:
     magic-string: "npm:^0.30.21"
-  checksum: 10c0/1f72c78c7a4c17634e140d932984c038724205a26cdfea09e476f75e0dbda8df4b1c25452b915ea232c5a88ee5eaeef349be29872952bab56e9bbb4e9385959f
+  checksum: 10c0/14ce5c813ff3ce385c36a3d6143e7eb098f7bc3ff98cf162c4cc0a62fd45f730b83411ddd182ee43cdfa748f63de9bf3ec6bcc7d2b3d0fbe9985f5cb3a277298
   languageName: node
   linkType: hard
 
@@ -552,16 +552,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@litsx/typescript@npm:^0.6.3":
-  version: 0.6.3
-  resolution: "@litsx/typescript@npm:0.6.3"
+"@litsx/typescript-session@npm:^0.2.1":
+  version: 0.2.2
+  resolution: "@litsx/typescript-session@npm:0.2.2"
+  peerDependencies:
+    typescript: ">=5"
+  checksum: 10c0/36dcda186331006a683bd1074a3f2fcf3c6c99c71c43962c993267c6ff0a1dea2a39329b945c3e7bf489fa880c4decaa5065da0e6ef08d9e0c5ee4204259ed12
+  languageName: node
+  linkType: hard
+
+"@litsx/typescript@npm:^0.7.0":
+  version: 0.7.0
+  resolution: "@litsx/typescript@npm:0.7.0"
   dependencies:
     "@babel/parser": "npm:^7.29.3"
+    "@litsx/authoring": "npm:^0.5.0"
+    "@litsx/typescript-session": "npm:^0.2.1"
   peerDependencies:
     typescript: ">=5"
   bin:
     litsx-tsc: dist/litsx-tsc.js
-  checksum: 10c0/8c03b30e607b7b6e56f0855b085ca1eaf95320f5e441149726c3177883c201d00492e530313a2f8056e6de52b4eaccccd4da056fcc4a7e539d136c2b636e2aab
+  checksum: 10c0/76cde3e7b7de74b9ebb4a4bf9ef5749cf086b72fc24140a1ad1e2bcde7bea99e6cb30f5a86fca8470fd86863cf26c05897f05f13ec6ee46607f440be667874c4
   languageName: node
   linkType: hard
 
@@ -4822,9 +4833,9 @@ __metadata:
   resolution: "vscode-litsx@workspace:."
   dependencies:
     "@changesets/cli": "npm:^2.31.0"
-    "@litsx/authoring": "npm:^0.4.0"
+    "@litsx/authoring": "npm:^0.5.0"
     "@litsx/core": "npm:^0.5.0"
-    "@litsx/typescript": "npm:^0.6.3"
+    "@litsx/typescript": "npm:^0.7.0"
     "@rollup/plugin-commonjs": "npm:^29.0.2"
     "@rollup/plugin-node-resolve": "npm:^16.0.3"
     "@vscode/vsce": "npm:^3.9.1"
