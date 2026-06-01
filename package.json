@@ -56,12 +56,12 @@
   "devDependencies": {
     "@changesets/cli": "^2.31.0",
     "@litsx/core": "^0.5.0",
-    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-commonjs": "^29.0.3",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@vscode/vsce": "^3.9.1",
     "lit": "^3.3.3",
-    "rollup": "^4.60.4",
-    "vitest": "^4.1.6"
+    "rollup": "^4.61.0",
+    "vitest": "^4.1.8"
   },
   "contributes": {
     "commands": [
