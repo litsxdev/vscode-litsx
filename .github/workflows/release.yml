@@ -90,7 +90,7 @@ jobs:
 
       - name: Cache Yarn state
         if: steps.gate.outputs.ready == 'true' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: |
             .yarn/install-state.gz
@@ -156,7 +156,7 @@ jobs:
           corepack prepare yarn@4.10.3 --activate
 
       - name: Cache Yarn state
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: |
             .yarn/install-state.gz
